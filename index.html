@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Byency Dreadlocks & Beauty Salon in Nairobi, Kenya. Professional dreadlock installation, retouch, hair treatment, and styling services. Book your appointment today!">
+    <meta name="keywords" content="dreadlocks salon Nairobi, sisterlocks Kenya, hair salon Nairobi, beauty salon, locs installation">
+    <meta name="author" content="Byency Dreadlocks & Beauty Salon">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://byencysalon.com/">
+    <meta property="og:title" content="Byency Dreadlocks & Beauty Salon - Nairobi, Kenya">
+    <meta property="og:description" content="Neat, painless styles that turn heads. Professional dreadlock and beauty services in Nairobi.">
+    <meta property="og:image" content="./images/dreadlocks.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://byencysalon.com/">
+    <meta property="twitter:title" content="Byency Dreadlocks & Beauty Salon - Nairobi, Kenya">
+    <meta property="twitter:description" content="Neat, painless styles that turn heads. Professional dreadlock and beauty services in Nairobi.">
+    <meta property="twitter:image" content="./images/dreadlocks.jpg">
+    
+    <title>Byency Dreadlocks & Beauty Salon | Nairobi, Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sticky Mobile CTA Bar -->
+    <div class="sticky-mobile-cta" id="stickyMobileCTA">
+        <a href="https://wa.me/254718454437?text=Hi%20Byency%20Salon%2C%20I%20want%20to%20book%20an%20appointment.%20My%20name%20is%20____%20and%20I%E2%80%99m%20interested%20in%20____%20on%20____%20(date)." class="btn-sticky btn-whatsapp" onclick="trackWhatsAppClick('mobile-sticky')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+            WhatsApp Book
+        </a>
+        <a href="tel:+254718454437" class="btn-sticky btn-call" onclick="trackCallClick()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+            Call
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Byency</h1>
+                    <span class="tagline">Dreadlocks & Beauty Salon</span>
+                </div>
+                <nav class="nav" id="nav">
+                    <a href="#services">Services</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#reviews">Reviews</a>
+                    <a href="#booking">Book Now</a>
+                    <a href="#location">Location</a>
+                </nav>
+                <a href="https://wa.me/254718454437?text=Hi%20Byency%20Salon%2C%20I%20want%20to%20book%20an%20appointment.%20My%20name%20is%20____%20and%20I%E2%80%99m%20interested%20in%20____%20on%20____%20(date)." class="btn btn-primary btn-header" onclick="trackWhatsAppClick('desktop-header')">
+                    Book on WhatsApp
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <img src="images/dreadlocks.jpg" alt="Byency Dreadlocks Salon" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="trust-cues">
+                    <div class="trust-item">
+                        <span class="trust-value">4.9★</span>
+                        <span class="trust-label">Rating</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-value">500+</span>
+                        <span class="trust-label">Happy Clients</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-value">100%</span>
+                        <span class="trust-label">Clean & Safe</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-value">Nairobi</span>
+                        <span class="trust-label">Located</span>
+                    </div>
+                </div>
+                <h1 class="hero-title">Neat, Painless Styles That Turn Heads</h1>
+                <p class="hero-subtitle">Look good. Feel confident. Experience professional dreadlock installation and beauty services that last. Our expert team delivers long-lasting, head-turning styles in a clean, friendly environment.</p>
+                <div class="hero-ctas">
+                    <a href="https://wa.me/254718454437?text=Hi%20Byency%20Salon%2C%20I%20want%20to%20book%20an%20appointment.%20My%20name%20is%20____%20and%20I%E2%80%99m%20interested%20in%20____%20on%20____%20(date)." class="btn btn-primary btn-large" onclick="trackWhatsAppClick('hero-primary')">
+                        Book on WhatsApp
+                        <span class="btn-microcopy">Reply time: usually under 5 minutes</span>
+                    </a>
+                    <a href="#services" class="btn btn-secondary btn-large">
+                        View Styles / Services
+                    </a>
+                </div>
+                <p class="hero-urgency">Limited daily slots — book early to secure your preferred time</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Professional services tailored to your unique style and needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M2 12h20M6 6h12v12H6z"/>
+                        </svg>
+                    </div>
+                    <h3>Dreadlocks Installation & Retouch</h3>
+                    <p>Expert installation of neat, long-lasting dreadlocks. Professional retouch services to maintain your locs in perfect condition.</p>
+                    <button class="btn btn-service" onclick="bookService('Dreadlocks Installation & Retouch')">Book this service</button>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Sisterlocks & Microlocs</h3>
+                    <p>Delicate, refined loc styles for a sophisticated look. Precision installation and maintenance of sisterlocks and microlocs.</p>
+                    <button class="btn btn-service" onclick="bookService('Sisterlocks & Microlocs')">Book this service</button>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3>Hair Treatment & Wash</h3>
+                    <p>Nourishing treatments and professional washing to keep your hair healthy, clean, and vibrant between styling sessions.</p>
+                    <button class="btn btn-service" onclick="bookService('Hair Treatment & Wash')">Book this service</button>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                            <line x1="7" y1="7" x2="7.01" y2="7"/>
+                        </svg>
+                    </div>
+                    <h3>Styling & Protective Styles</h3>
+                    <p>Creative styling options and protective styles that keep your hair healthy while looking absolutely stunning.</p>
+                    <button class="btn btn-service" onclick="bookService('Styling & Protective Styles')">Book this service</button>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <h3>Bridal & Events</h3>
+                    <p>Special occasion styling for your big day. Elegant bridal looks and event-ready styles that make you shine.</p>
+                    <button class="btn btn-service" onclick="bookService('Bridal & Events')">Book this service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Our Work</h2>
+                <p class="section-subtitle">See the transformation. Experience the quality.</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item reveal" data-image="images/dreadlocks.jpg">
+                    <img src="images/dreadlocks.jpg" alt="Dreadlock styling at Byency Salon">
+                    <div class="gallery-overlay">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-image="images/dreadlocks 3.jpg">
+                    <img src="images/dreadlocks 3.jpg" alt="Hair styling at Byency Salon">
+                    <div class="gallery-overlay">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-image="images/dreadlocks 4.jpg">
+                    <img src="images/dreadlocks 4.jpg" alt="Beauty services at Byency Salon">
+                    <div class="gallery-overlay">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-image="images/dreadlocks 5.jpg">
+                    <img src="images/dreadlocks 5.jpg" alt="Professional styling at Byency Salon">
+                    <div class="gallery-overlay">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-image="images/1768120715163.jpg">
+                    <img src="images/1768120715163.jpg" alt="Salon work at Byency">
+                    <div class="gallery-overlay">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-image="images/1768120745833.jpg">
+                    <img src="images/1768120745833.jpg" alt="Byency Salon styling">
+                    <div class="gallery-overlay">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+        <img src="" alt="" id="lightboxImage" class="lightbox-image">
+    </div>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Real experiences from real clients in Nairobi</p>
+            </div>
+            <div class="reviews-content">
+                <div class="reviews-video reveal">
+                    <div class="video-wrapper">
+                        <video controls class="reviews-video-player" id="reviewsVideo">
+                            <source src="videos/reviews.mp4" type="video/mp4">
+                            <source src="videos/reviews.webm" type="video/webm">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <p class="video-note">Watch real client testimonials</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Byency transformed my hair! The installation was so neat and professional. It's been 6 months and my locs still look amazing. The team is friendly and really knows their craft."</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah Wanjiru</strong>
+                            <span>Westlands, Nairobi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"I was nervous about getting dreadlocks, but Byency made the whole process painless and comfortable. The salon is super clean, and they take their time to get every detail right."</p>
+                        <div class="testimonial-author">
+                            <strong>Grace Akinyi</strong>
+                            <span>Karen, Nairobi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Best salon in Nairobi for locs! They did my retouch last month and it's still looking fresh. The booking on WhatsApp was so easy, and they respond really fast."</p>
+                        <div class="testimonial-author">
+                            <strong>Lucy Muthoni</strong>
+                            <span>Kilimani, Nairobi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Professional service from start to finish. My sisterlocks look incredible and I get compliments everywhere I go. Worth every shilling!"</p>
+                        <div class="testimonial-author">
+                            <strong>Mary Wambui</strong>
+                            <span>Lavington, Nairobi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"I've tried other salons, but Byency is in a league of their own. Clean environment, skilled stylists, and styles that last. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <strong>Jane Njeri</strong>
+                            <span>Parklands, Nairobi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"The bridal styling they did for my wedding was perfect! Everyone kept asking where I got my hair done. Byency made me feel like a queen on my special day."</p>
+                        <div class="testimonial-author">
+                            <strong>Esther Kamau</strong>
+                            <span>Runda, Nairobi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Why Choose Byency</h2>
+                <p class="section-subtitle">What sets us apart in Nairobi's beauty scene</p>
+            </div>
+            <div class="why-choose-grid">
+                <div class="why-item reveal">
+                    <div class="why-icon">✨</div>
+                    <h3>Clean & Friendly</h3>
+                    <p>Immaculate salon environment with a warm, welcoming atmosphere. Your comfort and safety are our top priorities.</p>
+                </div>
+                <div class="why-item reveal">
+                    <div class="why-icon">🎯</div>
+                    <h3>Neat, Long-Lasting Styles</h3>
+                    <p>Precision work that stands the test of time. Our styles maintain their freshness for months, saving you time and money.</p>
+                </div>
+                <div class="why-item reveal">
+                    <div class="why-icon">👩‍🎨</div>
+                    <h3>Professional Handling</h3>
+                    <p>Expert stylists trained in the latest techniques. Gentle, skilled hands that care for your hair as if it were their own.</p>
+                </div>
+                <div class="why-item reveal">
+                    <div class="why-icon">⏱️</div>
+                    <h3>Time Saving</h3>
+                    <p>Efficient processes without compromising quality. Get in, get styled, and get back to your day looking fabulous.</p>
+                </div>
+                <div class="why-item reveal">
+                    <div class="why-icon">🛡️</div>
+                    <h3>Hygiene First</h3>
+                    <p>100% clean tools and sanitized workspace. We follow strict hygiene protocols for your peace of mind.</p>
+                </div>
+                <div class="why-item reveal">
+                    <div class="why-icon">💎</div>
+                    <h3>Consistency</h3>
+                    <p>Every visit feels like the first time. Consistent quality and attention to detail you can count on.</p>
+                </div>
+            </div>
+            <div class="process-section reveal">
+                <h3 class="process-title">Our Simple Process</h3>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="process-number">1</div>
+                        <h4>Choose Service</h4>
+                        <p>Select the service that matches your style goals</p>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="process-number">2</div>
+                        <h4>Pick Time</h4>
+                        <p>Choose your preferred date and time slot</p>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="process-number">3</div>
+                        <h4>Confirm on WhatsApp</h4>
+                        <p>Quick confirmation and you're all set!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Book Your Appointment</h2>
+                <p class="section-subtitle">Fill out the form below and we'll send you a WhatsApp message to confirm</p>
+            </div>
+            <div class="booking-content">
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group reveal">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group reveal">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0712345678" required>
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+                    <div class="form-group reveal">
+                        <label for="service">Service *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="Dreadlocks Installation & Retouch">Dreadlocks Installation & Retouch</option>
+                            <option value="Sisterlocks & Microlocs">Sisterlocks & Microlocs</option>
+                            <option value="Hair Treatment & Wash">Hair Treatment & Wash</option>
+                            <option value="Styling & Protective Styles">Styling & Protective Styles</option>
+                            <option value="Bridal & Events">Bridal & Events</option>
+                        </select>
+                        <span class="error-message" id="serviceError"></span>
+                    </div>
+                    <div class="form-row reveal">
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" name="date" required>
+                            <span class="error-message" id="dateError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Preferred Time *</label>
+                            <input type="time" id="time" name="time" required>
+                            <span class="error-message" id="timeError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group reveal">
+                        <label for="notes">Additional Notes (optional)</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your hair type, style preferences, or any special requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large reveal">
+                        Send Booking Request via WhatsApp
+                    </button>
+                </form>
+                <div class="quick-booking reveal">
+                    <h3>Quick Booking</h3>
+                    <div class="quick-buttons">
+                        <button class="btn btn-quick" onclick="quickBook('today')">Book for Today</button>
+                        <button class="btn btn-quick" onclick="quickBook('weekend')">Book for Weekend</button>
+                        <button class="btn btn-quick" onclick="quickBook('price')">Ask for Price</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Visit Us</h2>
+                <p class="section-subtitle">Located in Nairobi, Kenya</p>
+            </div>
+            <div class="location-content">
+                <div class="location-info reveal">
+                    <h3>Byency Dreadlocks & Beauty Salon</h3>
+                    <div class="location-details">
+                        <div class="location-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <div>
+                                <strong>Address</strong>
+                                <p>Nairobi, Kenya</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <div>
+                                <strong>Operating Hours</strong>
+                                <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
+                                <p>Sunday: 10:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="location-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <div>
+                                <strong>Service Area</strong>
+                                <p>Nairobi and surrounding areas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://maps.app.goo.gl/tia9bf3Gfspf4dE6A" target="_blank" class="btn btn-primary" rel="noopener">
+                        Get Directions on Google Maps
+                    </a>
+                </div>
+                <div class="location-map reveal">
+                    <!-- 
+                    Google Maps Embed:
+                    To get the embed code: 
+                    1. Go to https://maps.app.goo.gl/tia9bf3Gfspf4dE6A
+                    2. Click the menu (three lines) > Share or embed map
+                    3. Click "Embed a map" and copy the iframe code
+                    4. Replace the src URL below with your embed URL
+                    -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8214!2d36.8214!3d-1.2864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMcKwMTcnMTEuMCJTIDM2wrA0OScxNy4wIkU!5e0!3m2!1sen!2ske!4v1234567890"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Byency Dreadlocks & Beauty Salon Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Byency</h3>
+                    <p class="footer-tagline">Dreadlocks & Beauty Salon</p>
+                    <p class="footer-description">Neat, painless styles that turn heads. Professional beauty services in Nairobi, Kenya.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <a href="https://wa.me/254718454437" onclick="trackWhatsAppClick('footer')">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                                0718454437
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+254718454437" onclick="trackCallClick()">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                Call Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:Byencydreadlockssalon@gmail.com">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                                Byencydreadlockssalon@gmail.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul class="footer-social">
+                        <li>
+                            <a href="https://web.facebook.com/byencydreadlockssalon/?_rdc=1&_rdr#" target="_blank" rel="noopener" aria-label="Facebook">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/byencysalon/?hl=en" target="_blank" rel="noopener" aria-label="Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://x.com/byencylocs" target="_blank" rel="noopener" aria-label="Twitter/X">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Byency Dreadlocks & Beauty Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
